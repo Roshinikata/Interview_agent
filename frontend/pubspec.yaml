@@ -1,0 +1,71 @@
+name: vlsi_interview_platform
+description: AI-powered VLSI Technical Interview Platform
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI Components
+  cupertino_icons: ^1.0.6
+  flutter_animate: ^4.5.0
+  percent_indicator: ^4.2.3
+  animated_text_kit: ^4.2.2
+  lottie: ^3.1.0
+
+  # State Management
+  provider: ^6.1.1
+  flutter_riverpod: ^2.4.10
+
+  # Network & WebSocket
+  web_socket_channel: ^2.4.0
+  http: ^1.2.0
+  dio: ^5.4.1
+
+  # Audio
+  just_audio: ^0.9.36
+  record: ^5.0.4
+  audio_waveforms: ^1.0.5
+  audioplayers: ^5.2.1
+
+  # File Handling
+  file_picker: ^6.1.1
+  path_provider: ^2.1.2
+
+  # Utilities
+  uuid: ^4.3.3
+  intl: ^0.19.0
+  equatable: ^2.0.5
+  collection: ^1.18.0
+
+  # Permissions
+  permission_handler: ^11.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  # Uncomment and add assets when available
+  # assets:
+  #   - assets/
+  #   - assets/animations/
+
+  # Uncomment and add fonts when available
+  # fonts:
+  #   - family: Inter
+  #     fonts:
+  #       - asset: fonts/Inter-Regular.ttf
+  #       - asset: fonts/Inter-Medium.ttf
+  #         weight: 500
+  #       - asset: fonts/Inter-Bold.ttf
+  #         weight: 700
